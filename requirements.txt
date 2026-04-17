@@ -1,0 +1,11 @@
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+requests>=2.31
+matplotlib>=3.8
+seaborn>=0.13
+tqdm>=4.66
+nbformat>=5.9
+jupyterlab>=4.0
+ipykernel>=6.29
+faostat>=1.0
